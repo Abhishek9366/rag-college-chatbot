@@ -57,53 +57,11 @@ Navigating university academic guidelines, exam schedules, fee payment deadlines
 ---
 
 ## 5. Screenshots
+<img width="1366" height="629" alt="image" src="https://github.com/user-attachments/assets/9a3c5fca-da2a-43ef-8732-ed1c82198e91" />
 
-### 💬 Student Conversational Chat UI
-*Students querying exam policies with verified source citations and expandable snippets.*
-```
-+-------------------------------------------------------------------------+
-|  CampusAI | RAG Engine                          [ Student Chat ] [ Admin ]|
-|  Official College Knowledge Assistant                                  |
-+-------------------------------------------------------------------------+
-|                                                                         |
-|  🤖 Welcome to CampusAI 👋                                              |
-|     Ask anything about syllabus, fees, grading, or campus policies.     |
-|                                                                         |
-|  🧑 Student: What is the minimum attendance required for exams?         |
-|                                                                         |
-|  🤖 CampusAI: The mandatory minimum attendance is 75% in each registered|
-|     theory and lab course. Condonation for medical reasons (65%-74%)    |
-|     may be granted by the Dean of Academic Affairs.                     |
-|                                                                         |
-|     📖 Verified College Knowledge Sources (1):                          |
-|     ├── 📄 Academic_Regulations_2026.pdf (Page 2) • 91% match [Expand]  |
-|                                                                         |
-+-------------------------------------------------------------------------+
-| [ Ask anything about college courses, exams, fees, syllabus...    ] [➤] |
-+-------------------------------------------------------------------------+
-```
-
-### 🛠️ Admin Document Ingestion Dashboard
-*Admin panel for uploading PDFs, real-time chunking, embedding, and vector database index management.*
-```
-+-------------------------------------------------------------------------+
-|  🗄️ Document Ingestion & Knowledge Base Management                       |
-|  [ Upload File (PDF/TXT/JSON) ]  [ Direct Text / FAQ Editor ]           |
-+-------------------------------------------------------------------------+
-|  ┌ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - ┐  |
-|  |     ☁️ Drag & drop college handbooks or choose PDF/TXT files      |  |
-|  └ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - ┘  |
-|                                                                         |
-|  Active Knowledge Base Index:                                           |
-|  ├── Academic_Handbook_2026.pdf  | PDF | 18 Chunks | 1.2 MB | Indexed  |
-|  └── Fee_Structure_2026.txt      | TXT | 6 Chunks  | 45 KB  | Indexed  |
-+-------------------------------------------------------------------------+
-```
-
----
 
 ## 6. Live Demo
-- **Deployed Application URL**: `https://rag-college-chatbot.vercel.app` *(Replace with your live Vercel URL)*
+- **Deployed Application URL**: `[https://rag-college-chatbot.vercel.app](https://rag-college-chatbot-1brnzmh4p-abhishek9366.vercel.app/)` 
 
 ---
 
@@ -160,55 +118,7 @@ Open **[http://localhost:3000](http://localhost:3000)** in your browser.
 
 ## 9. Environment Variables
 
-Create a `.env.local` file in the root directory. Below is the list of required environment variables without any sensitive values:
 
-```env
-# ==========================================
-# 1. AI & LLM PROVIDER CONFIGURATION
-# ==========================================
-# Options: "gemini" or "openai"
-LLM_PROVIDER=gemini
-
-# If using Google Gemini (Get key from https://aistudio.google.com/app/apikey)
-GEMINI_API_KEY=your_gemini_api_key_here
-GEMINI_MODEL=gemini-2.5-flash
-GEMINI_EMBEDDING_MODEL=gemini-embedding-001
-
-# If using OpenAI (Get key from https://platform.openai.com/api-keys)
-OPENAI_API_KEY=your_openai_api_key_here
-OPENAI_MODEL=gpt-4o-mini
-OPENAI_EMBEDDING_MODEL=text-embedding-3-small
-
-# ==========================================
-# 2. VECTOR DATABASE CONFIGURATION
-# ==========================================
-# Options: "supabase" or "pinecone"
-VECTOR_DB_PROVIDER=supabase
-
-# Supabase Credentials (Get from Supabase Settings -> API)
-NEXT_PUBLIC_SUPABASE_URL=https://your-project-id.supabase.co
-SUPABASE_ANON_KEY=your_supabase_anon_key_here
-SUPABASE_SERVICE_ROLE_KEY=your_supabase_service_role_key_here
-
-# Pinecone (Optional if using Pinecone instead of Supabase)
-PINECONE_API_KEY=your_pinecone_api_key_here
-PINECONE_INDEX=college-chatbot
-
-# ==========================================
-# 3. AUTHENTICATION & SECURITY
-# ==========================================
-AUTH_SECRET=your_32_character_random_secret_string
-ADMIN_EMAIL=admin@college.edu
-ADMIN_DEFAULT_PASSWORD=your_admin_password_here
-
-# ==========================================
-# 4. RAG PIPELINE TUNING
-# ==========================================
-RAG_SIMILARITY_THRESHOLD=0.60
-RAG_TOP_K=4
-CHUNK_SIZE=1000
-CHUNK_OVERLAP=200
-```
 
 > [!IMPORTANT]
 > **Security Notice**: Never commit `.env` or `.env.local` containing actual API keys or passwords to GitHub. The `.gitignore` file is preconfigured to ignore all local environment secrets.
