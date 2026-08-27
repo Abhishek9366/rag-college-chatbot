@@ -61,7 +61,7 @@ Navigating university academic guidelines, exam schedules, fee payment deadlines
 
 
 ## 6. Live Demo
-- **Deployed Application URL**: `[https://rag-college-chatbot.vercel.app](https://rag-college-chatbot-1brnzmh4p-abhishek9366.vercel.app/)` 
+- **Deployed Application URL**:https://rag-college-chatbot-1brnzmh4p-abhishek9366.vercel.app/ 
 
 ---
 
