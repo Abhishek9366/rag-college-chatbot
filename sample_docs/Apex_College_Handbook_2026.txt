@@ -1,0 +1,37 @@
+# APEX UNIVERSITY - OFFICIAL ACADEMIC REGULATIONS & POLICIES 2026
+
+## Section 1: Academic Programs & Credit Structure
+- Apex University offers Bachelor of Technology (B.Tech) in Computer Science, AI & Data Science, Electronics, and Mechanical Engineering.
+- Duration: 4 Academic Years (8 Semesters).
+- Total Graduation Requirement: 160 Academic Credits + 4 Non-Academic / Internship Credits.
+- Maximum duration to complete degree: 6 Years.
+
+## Section 2: Attendance & Condonation Rules
+- Mandatory Minimum Attendance: 75% in each enrolled theory and laboratory course.
+- Condonation for Medical Emergency: Attendance between 65% and 74.9% may be condoned by the Dean of Academic Affairs upon medical certificate submission within 7 working days.
+- Debarred Status: Students with attendance below 65% are strictly debarred from taking end-semester examinations and must re-register the course in the summer semester.
+
+## Section 3: Examination & Grading System
+- Evaluation Ratio: Continuous Internal Assessment (CIA) = 40%, End-Semester Examination (ESE) = 60%.
+- Minimum Passing Threshold: 40% in ESE AND 45% combined total.
+- Letter Grades & Grade Points:
+  * Grade S: 90 - 100% (10.0 GP) - Outstanding
+  * Grade A: 80 - 89% (9.0 GP) - Excellent
+  * Grade B: 70 - 79% (8.0 GP) - Very Good
+  * Grade C: 60 - 69% (7.0 GP) - Good
+  * Grade D: 45 - 59% (6.0 GP) - Satisfactory
+  * Grade F: Below 45% (0.0 GP) - Fail / Backlog
+
+## Section 4: Tuition Fees, Deadlines & Scholarships
+- Annual Tuition Fee: $8,500 per academic year for Engineering; $6,500 for Management & Arts.
+- Semester Installment Deadlines:
+  * Fall Semester: August 10th
+  * Spring Semester: January 15th
+- Late Surcharge: $50 for payment within 15 days past deadline; $150 up to 30 days.
+- Merit Scholarships: 50% tuition waiver for students scoring SGPA >= 9.5 in the previous academic year.
+
+## Section 5: Campus Facilities & Timings
+- Central Library: 8:00 AM - 10:00 PM (Monday to Saturday); 10:00 AM - 5:00 PM (Sunday).
+- Hostel In-Time / Curfew: 9:30 PM for First-Year students; 10:30 PM for Senior students.
+- Campus Clinic & Emergency: Open 24x7 with doctor on duty and ambulance service (Call ext. 108).
+- Registrar Office Contact: registrar@apexuniv.edu | Tel: +1 (555) 019-2834.
