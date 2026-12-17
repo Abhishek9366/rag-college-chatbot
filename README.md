@@ -10,7 +10,7 @@
 ---
 
 ## 1. Project Name
-**CampusAI: Production-Grade RAG-Based Academic & College Intelligence Assistant** Live-Demo: rag-college-chatbot.vercel.app
+**CampusAI: Production-Grade RAG-Based Academic & College Intelligence Assistant** **Live Demo:** [rag-college-chatbot.vercel.app](https://rag-college-chatbot.vercel.app)
 
 ---
 
